@@ -1,0 +1,8 @@
+{
+  "name": "hrp-bench-node",
+  "version": "1.0.0",
+  "description": "HRP (Hierarchical Risk Parity) cross-language benchmark — Node.js",
+  "type": "module",
+  "scripts": { "bench": "node bench.mjs" },
+  "license": "MIT"
+}
